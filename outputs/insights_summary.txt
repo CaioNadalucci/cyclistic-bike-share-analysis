@@ -1,0 +1,13 @@
+Total de viagens: 5722811
+Duração média da viagem (min): 21.55
+Usuários por tipo:
+# A tibble: 2 × 4
+  member_casual   rides avg_duration median_duration
+  <fct>           <int>        <dbl>           <dbl>
+1 member        3176661         13.4            9.37
+2 casual        2546150         31.7           15.8 
+
+Principais insights:
+- Usuários 'casual' têm maior número absoluto de viagens em fins de semana (ex.: sáb/dom).
+- Usuários 'member' tendem a ter viagens mais curtas, com picos em horários de deslocamento (manha/tarde).
+- Estratégia de retenção: focar promoções para converter 'casual' em 'member' após o uso repetido nos finais de semana.
